@@ -1,0 +1,94 @@
+* {
+    padding: 0px; /* padding is spacing around elements(like text or images) */
+    margin: 0px;  /* margin is used to give spacing betwween elements */
+    box-sizing: border-box; /* border-box sets the width and height of the box including padding and border while content-box sets the width and height of the content and not include padding and border */
+}
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: linear-gradient(to left,antiquewhite, rgb(218, 218, 167));
+    /* background-repeat:no-repeat;
+    background-attachment: fixed; */
+    padding:24px;
+    /* border-style:double;
+    border-radius: 20px; */
+}
+
+.tech-stack {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tech-stack li {
+  padding: 6px 14px;
+  background-color: #eff6ff;
+  color: #1e3a8a;
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.profile-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.profile-links a {
+  display: block;
+  padding: 12px 16px;
+  background-color: #1e3a8a;
+  color: #ffffff;
+  text-decoration: none;
+  text-align: center;
+  font-weight: 600;
+  border-radius: 999px;
+  transition: background-color 0.3s ease;
+}
+
+.profile-links a:hover {
+  background-color: #ea580c;
+}
+
+.od{
+   font-style: oblique;
+   margin-top: 18px;
+   margin-bottom: 6px;
+   font-weight:bold;
+   text-decoration:none;
+   font-size:1.1rem;
+} 
+
+main ul:first-of-type {
+  padding-left: 18px;
+  line-height: 1.5;
+}
+
+/* ul{
+    font-family: "Press Start 2P";
+    font-style: italic;
+} */
+
+.card {
+  width: 100%;
+  color: #475569;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
+  max-width: 480px;
+  padding: 32px 24px;
+  background-color: #ffffff;
+  border: 2px solid #1e3a8a;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+
