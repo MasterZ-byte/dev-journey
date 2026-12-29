@@ -129,7 +129,7 @@ main ul:first-of-type {
 }
 
 @media (max-width: 500px) {
-  .projects-card {
+  .projects-grid {
     grid-template-columns: 1fr;
   }
 
