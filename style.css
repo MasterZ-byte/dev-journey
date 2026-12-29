@@ -23,6 +23,8 @@ body{
   gap: 12px;
 }
 
+
+
 .project-card{
   padding: 14px;
   border: 1px solid #bfdbfe;
@@ -54,7 +56,13 @@ body{
   gap: 10px;
 }
 
+.tech-stack li:hover{
+   border-color: green;
+   transform: translateY(-2px);
+}
+
 .tech-stack li {
+  transition: border-color 0.2s ease, transform 0.2s ease;
   padding: 6px 14px;
   background-color: #eff6ff;
   color: #1e3a8a;
